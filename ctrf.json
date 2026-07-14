@@ -1,0 +1,68 @@
+{
+    "results": {
+        "tool": {
+            "name": "pytest",
+            "version": "8.4.1"
+        },
+        "summary": {
+            "tests": 4,
+            "passed": 0,
+            "failed": 4,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1783837147.773671,
+            "stop": 1783837147.8122935
+        },
+        "tests": [
+            {
+                "name": "test_outputs.py::test_report_is_valid_json",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 0.0007931349973659962,
+                "start": 1783837147.791456,
+                "stop": 1783837147.8053856,
+                "retries": 0,
+                "file_path": "test_outputs.py",
+                "trace": "def test_report_is_valid_json():\n        # SC-1: report.json exists and is valid JSON\n>       with open(REPORT) as f:\n             ^^^^^^^^^^^^\nE       FileNotFoundError: [Errno 2] No such file or directory: '/app/report.json'\n\n/tests/test_outputs.py:8: FileNotFoundError",
+                "message": "The test failed in the call phase"
+            },
+            {
+                "name": "test_outputs.py::test_report_has_correct_total_requests",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 0.0005658680020133033,
+                "start": 1783837147.8056467,
+                "stop": 1783837147.8078914,
+                "retries": 0,
+                "file_path": "test_outputs.py",
+                "trace": "def test_report_has_correct_total_requests():\n        # SC-2: total_requests equals the number of log lines\n>       with open(REPORT) as f:\n             ^^^^^^^^^^^^\nE       FileNotFoundError: [Errno 2] No such file or directory: '/app/report.json'\n\n/tests/test_outputs.py:15: FileNotFoundError",
+                "message": "The test failed in the call phase"
+            },
+            {
+                "name": "test_outputs.py::test_report_has_correct_unique_ips",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 0.0004641760024242103,
+                "start": 1783837147.8080816,
+                "stop": 1783837147.8098917,
+                "retries": 0,
+                "file_path": "test_outputs.py",
+                "trace": "def test_report_has_correct_unique_ips():\n        # SC-3: unique_ips equals the number of distinct client IPs\n>       with open(REPORT) as f:\n             ^^^^^^^^^^^^\nE       FileNotFoundError: [Errno 2] No such file or directory: '/app/report.json'\n\n/tests/test_outputs.py:22: FileNotFoundError",
+                "message": "The test failed in the call phase"
+            },
+            {
+                "name": "test_outputs.py::test_report_has_correct_top_path",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 0.0004877130122622475,
+                "start": 1783837147.8100598,
+                "stop": 1783837147.8119962,
+                "retries": 0,
+                "file_path": "test_outputs.py",
+                "trace": "def test_report_has_correct_top_path():\n        # SC-4: top_path is the most-requested path\n>       with open(REPORT) as f:\n             ^^^^^^^^^^^^\nE       FileNotFoundError: [Errno 2] No such file or directory: '/app/report.json'\n\n/tests/test_outputs.py:29: FileNotFoundError",
+                "message": "The test failed in the call phase"
+            }
+        ]
+    }
+}
